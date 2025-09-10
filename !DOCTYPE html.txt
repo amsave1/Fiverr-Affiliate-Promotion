@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A powerful article on Black land loss and the movement to reclaim it in the Mississippi Delta and beyond." />
+  <title>The Great Theft: Black Land Loss and the Fight to Reclaim a Stolen Legacy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f7f7f5;
+      color: #1c1c1c;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 2rem;
+    }
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #222;
+    }
+    h2 {
+      font-size: 1.75rem;
+      margin-top: 2rem;
+      color: #333;
+    }
+    p {
+      font-size: 1.1rem;
+      margin: 1rem 0;
+    }
+    .quote {
+      font-style: italic;
+      background: #eaeaea;
+      padding: 1rem;
+      border-left: 4px solid #444;
+      margin: 2rem 0;
+    }
+    .visual {
+      margin: 2rem 0;
+      text-align: center;
+    }
+    .visual img {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    footer {
+      margin-top: 4rem;
+      font-size: 0.9rem;
+      text-align: center;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>The Great Theft: Black Land Loss and the Fight to Reclaim a Stolen Legacy</h1>
+    <p><strong>By [Your Name], for the Voices Still Rising from the Soil</strong></p>
+
+    <p>In the heart of the Mississippi Delta and across the American South, a slow, methodical theft unfolded—not over one year or one decade, but over an entire century. What was stolen wasn’t just land—it was legacy. It was freedom. It was the future.</p>
+
+    <div class="quote">
+      "113,000 acres lost every year. Over 300 acres lost every day. More than 12 acres lost every single hour—for 115 years."
+    </div>
+
+    <p>From 1910 to today, Black farmers in the United States lost over <strong>13 million acres of land</strong>. This land wasn’t simply abandoned. It was <em>taken</em>, stripped from their hands by a combination of legal deception, systemic racism, and government betrayal.</p>
+
+    <h2>The Weight of the Land</h2>
+    <p>In 1910, Black farmers held 14–15 million acres of land—hard-earned through sweat, survival, and strategy after emancipation. Today, only 1 million acres remain in Black hands—a 90% drop. This loss is not just historical—it’s ongoing. It is the largest forced land loss in modern U.S. history, and it was done without war, without tanks, but with signatures, silence, and sabotage.</p>
+
+    <div class="visual">
+      <img src="https://example.com/black-farmer-delta.jpg" alt="Black farmer standing on farmland at sunrise">
+      <p><em>Photo: A new generation of farmers rises in the Delta.</em></p>
+    </div>
+
+    <h2>A Legacy Sabotaged</h2>
+    <p>The land was stolen by:</p>
+    <ul>
+      <li>Heir property laws that fractured ownership</li>
+      <li>Discriminatory USDA lending</li>
+      <li>White terrorism and legal manipulation</li>
+      <li>Government abandonment</li>
+    </ul>
+    <p>This stripped Black communities of wealth, autonomy, and political power. But still—they endure.</p>
+
+    <h2>The Resurrection</h2>
+    <p>Today, a movement is blooming. Across the Mississippi Delta and beyond, Black farmers are reclaiming land, teaching the youth, and planting not just crops—but <strong>power</strong>.</p>
+
+    <h2>Why the World Must Care</h2>
+    <p>This is not just Black history. This is not just American history. This is global history—a story of wealth stolen, culture attacked, and resilience weaponized against oppression.</p>
+
+    <h2>A Call to the Masses</h2>
+    <p>If you care about climate justice, economic justice, or social healing—you must care about Black land justice. If you believe in legacy and future—you must believe in returning what was stolen.</p>
+
+    <div class="quote">
+      "The soil remembers. The land still calls. And the people are answering—with fists full of seeds and eyes fixed on justice."
+    </div>
+
+    <footer>
+      &copy; 2025 Reclaim the Soil Collective. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
